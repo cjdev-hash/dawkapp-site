@@ -1,41 +1,21 @@
 # DawkApp Website
 
-Statyczna strona-wizytówka przygotowana pod `dawkapp.pl` i GitHub Pages.
+Statyczna strona `https://dawkapp.pl` publikowana przez GitHub Pages (plik `CNAME`).
 
-## Co tu jest
+## Pliki
 
-- `index.html` - landing page z CTA do Google Play, sekcjami funkcji, prywatności i Free/Premium
-- `privacy.html` - pełna strona polityki prywatności
+- `index.html` - landing page z CTA do Google Play, sekcjami funkcji i Premium
+- `privacy.html` - polityka prywatności (oficjalny link w Play Console i w aplikacji)
+- `regulamin.html` - regulamin, w tym zasady subskrypcji, zwrotów i reklamacji
+- `usun-konto.html` - instrukcja usuwania konta i danych (link „Usuwanie konta” w Play Console)
 - `styles.css` - wspólny styl strony
-- `app-ads.txt` - plik dla Google AdMob
-- `assets/` - logo i favicon
-- `CNAME.example` - przykładowa zawartość pliku `CNAME` po zakupie domeny
+- `app-ads.txt` - plik autoryzacji sprzedawców Google AdMob
+- `sitemap.xml`, `robots.txt` - SEO
+- `assets/`, `user_Folder/` - grafiki
 
-## Co trzeba uzupełnić przed publikacją
+## Spójność danych
 
-W plikach `index.html` i `privacy.html` podmień placeholdery:
-
-- adres podmiotu publikującego
-- dane rejestrowe podmiotu publikującego
-
-Aktualnie strona ma już wpisane:
-
-- email kontaktowy: `cjdevski@gmail.com`
-- brand / nazwa aplikacji: `DawkApp`
-- adres strony wsparcia: `https://dawkapp.pl`
-- datę polityki prywatności: `13 kwietnia 2026`
-
-## Sugerowany minimalny setup
-
-1. Kup domenę `dawkapp.pl`.
-2. Wrzuć zawartość tego katalogu do repo, z którego publikujesz GitHub Pages.
-3. Włącz GitHub Pages dla tego repo.
-4. Gdy domena będzie gotowa, skopiuj `CNAME.example` do pliku `CNAME` i zostaw w nim `dawkapp.pl`.
-5. Ustaw własną domenę w konfiguracji GitHub Pages.
-6. Dodaj stronę do Google Search Console i zweryfikuj własność domeny.
-
-## Po publikacji
-
-- dodaj link do `dawkapp.pl` na stronie głównej `cjdev-hash.github.io`
-- użyj `https://dawkapp.pl/privacy.html` jako oficjalnego linku polityki prywatności
-- zachowaj spójne dane firmy z CEIDG/KRS, D-U-N-S, Google Payments i Play Console
+Dane podmiotu (BE CREATIVE KRZYSZTOF DĘBSKI, adres, e-mail) muszą być takie same
+jak w Play Console, Google Payments i CEIDG. Po zmianie funkcji aplikacji
+(nowe SDK, nowe dane w chmurze) zaktualizuj `privacy.html`, `usun-konto.html`
+i formularz Data safety w Play Console.

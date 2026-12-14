@@ -509,8 +509,25 @@ a {
     letter-spacing: -0.03em;
 }
 
-.policy-card ul {
+.policy-card ul,
+.policy-card ol {
     padding-left: 22px;
+}
+
+.policy-card ol li,
+.policy-card ul li {
+    margin-bottom: 6px;
+}
+
+.policy-card ol ul {
+    margin-top: 6px;
+}
+
+.policy-address {
+    padding: 14px 18px;
+    border-left: 4px solid var(--teal);
+    border-radius: 12px;
+    background: var(--bg-soft);
 }
 
 .policy-meta {
